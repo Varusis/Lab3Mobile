@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "lab3"
 include(":app")
- 

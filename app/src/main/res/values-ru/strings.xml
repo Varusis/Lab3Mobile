@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">30 дней кода</string>
+    <string name="day_label">День %1$d</string>
+    <string name="btn_back">Назад</string>
+</resources>

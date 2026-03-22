@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">30 Days of Code</string>
+    <string name="day_label">Day %1$d</string>
+    <string name="btn_back">Back</string>
+</resources>
