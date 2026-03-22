@@ -1,3 +1,125 @@
 <resources>
-    <string name="app_name">lab3</string>
+    <string name="app_name">30 Days of Code</string>
+    <string name="day_label">Day %1$d</string>
+    <string name="btn_back">Back</string>
+
+    <string name="t1" translatable="false">Метод утенка</string>
+    <string name="s1" translatable="false">Объясните код игрушке.</string>
+    <string name="f1" translatable="false">Если не получается найти баг, попробуйте вслух объяснить логику кода желтой уточке. Это заставляет мозг работать иначе.</string>
+
+    <string name="t2" translatable="false">Чистая функция</string>
+    <string name="s2" translatable="false">Избегайте побочных эффектов.</string>
+    <string name="f2" translatable="false">Функция должна зависеть только от входных аргументов и всегда возвращать один и тот же результат.</string>
+
+    <string name="t3" translatable="false">Правило бойскаута</string>
+    <string name="s3" translatable="false">Оставляйте код чище, чем нашли.</string>
+    <string name="f3" translatable="false">Если вы зашли в файл поправить баг, попутно исправьте хотя бы одну опечатку в комментариях или именовании.</string>
+
+    <string name="t4" translatable="false">Принцип DRY</string>
+    <string name="s4" translatable="false">Don\'t Repeat Yourself.</string>
+    <string name="f4" translatable="false">Не дублируйте логику. Если один и тот же код встречается дважды, вынесите его в отдельную функцию.</string>
+
+    <string name="t5" translatable="false">Принцип KISS</string>
+    <string name="s5" translatable="false">Keep It Simple, Stupid.</string>
+    <string name="f5" translatable="false">Не усложняйте архитектуру там, где достаточно простого условия. Простота — залог надежности.</string>
+
+    <string name="t6" translatable="false">YAGNI</string>
+    <string name="s6" translatable="false">Вам это не понадобится.</string>
+    <string name="f6" translatable="false">Не пишите код "на будущее". Вы только потратите время на поддержку того, что может не пригодиться.</string>
+
+    <string name="t7" translatable="false">Сон и мозг</string>
+    <string name="s7" translatable="false">Спите минимум 7-8 часов.</string>
+    <string name="f7" translatable="false">Недостаток сна напрямую коррелирует с количеством багов. Сон — это часть работы программиста.</string>
+
+    <string name="t8" translatable="false">Commit Message</string>
+    <string name="s8" translatable="false">Пишите понятные сообщения.</string>
+    <string name="f8" translatable="false">"Fixed stuff" — плохой коммит. Пишите кратко: что именно изменено и почему.</string>
+
+    <string name="t9" translatable="false">Code Review</string>
+    <string name="s9" translatable="false">Не бойтесь критики.</string>
+    <string name="f9" translatable="false">Ревью кода — это способ обмена опытом. Учитесь у коллег и делитесь знаниями сами.</string>
+
+    <string name="t10" translatable="false">Слепая печать</string>
+    <string name="s10" translatable="false">Печатайте вслепую.</string>
+    <string name="f10" translatable="false">Скорость набора текста убирает барьер между вашей мыслью и кодом в редакторе.</string>
+
+    <string name="t11" translatable="false">Регулярные выражения</string>
+    <string name="s11" translatable="false">Не бойтесь Regex.</string>
+    <string name="f11" translatable="false">Изучите основы регулярок. Это мощный инструмент для поиска и замены текста в коде.</string>
+
+    <string name="t12" translatable="false">Горячие клавиши</string>
+    <string name="s12" translatable="false">Освойте Android Studio.</string>
+    <string name="f12" translatable="false">Используйте Ctrl+D (дублирование) и Ctrl+Shift+Up (перемещение). Мышка замедляет работу.</string>
+
+    <string name="t13" translatable="false">Логирование</string>
+    <string name="s13" translatable="false">Используйте Log.d грамотно.</string>
+    <string name="f13" translatable="false">Не оставляйте лишние логи. Используйте уникальные теги для быстрой фильтрации в Logcat.</string>
+
+    <string name="t14" translatable="false">Прогулки</string>
+    <string name="s14" translatable="false">Гуляйте без телефона.</string>
+    <string name="f14" translatable="false">Лучшие идеи приходят, когда мозг находится в режиме отдыха во время ходьбы.</string>
+
+    <string name="t15" translatable="false">Документация</string>
+    <string name="s15" translatable="false">Читайте официальные доки.</string>
+    <string name="f15" translatable="false">Первоисточник точнее StackOverflow. Чтение доков Google развивает глубокое понимание системы.</string>
+
+    <string name="t16" translatable="false">Именование</string>
+    <string name="s16" translatable="false">Не жалейте букв для имен.</string>
+    <string name="f16" translatable="false">Имя userIsAuthenticated лучше, чем flag. Понятный код не нуждается в комментариях.</string>
+
+    <string name="t17" translatable="false">Refactoring</string>
+    <string name="s17" translatable="false">Улучшайте код постоянно.</string>
+    <string name="f17" translatable="false">Рефакторинг — это не разовая акция, а постоянная часть процесса разработки фичи.</string>
+
+    <string name="t18" translatable="false">Hard Skills</string>
+    <string name="s18" translatable="false">Изучайте Android Internals.</string>
+    <string name="f18" translatable="false">Поймите, как работает жизненный цикл Activity. Это база для стабильного приложения.</string>
+
+    <string name="t19" translatable="false">Soft Skills</string>
+    <string name="s19" translatable="false">Умейте общаться.</string>
+    <string name="f19" translatable="false">Программирование — работа с людьми. Умение договориться важнее умения писать алгоритм.</string>
+
+    <string name="t20" translatable="false">Осанка</string>
+    <string name="s20" translatable="false">Следите за спиной.</string>
+    <string name="f20" translatable="false">Верхний край монитора должен быть на уровне глаз. Ваше тело скажет вам спасибо.</string>
+
+    <string name="t21" translatable="false">Git Branching</string>
+    <string name="s21" translatable="false">Работайте в ветках.</string>
+    <string name="f21" translatable="false">Никогда не делайте правки прямо в main. Каждая новая фича — это новая ветка.</string>
+
+    <string name="t22" translatable="false">Библиотеки</string>
+    <string name="s22" translatable="false">Не изобретайте велосипед.</string>
+    <string name="f22" translatable="false">Используйте Retrofit или Glide, но разбирайтесь, как они работают под капотом.</string>
+
+    <string name="t23" translatable="false">Математика</string>
+    <string name="s23" translatable="false">Повторите базу.</string>
+    <string name="f23" translatable="false">Логика и графы часто встречаются в задачах по разработке сложных интерфейсов.</string>
+
+    <string name="t24" translatable="false">Тёмная тема</string>
+    <string name="s24" translatable="false">Берегите зрение.</string>
+    <string name="f24" translatable="false">Используйте тёмную тему в IDE и снижайте яркость монитора по вечерам.</string>
+
+    <string name="t25" translatable="false">Юмор</string>
+    <string name="s25" translatable="false">Смейтесь над багами.</string>
+    <string name="f25" translatable="false">Позитивный настрой помогает пережить сложные дедлайны. Ошибка — это всего лишь урок.</string>
+
+    <string name="t26" translatable="false">Английский</string>
+    <string name="s26" translatable="false">Учите технический язык.</string>
+    <string name="f26" translatable="false">Все свежие новости и библиотеки появляются сначала на английском языке.</string>
+
+    <string name="t27" translatable="false">Рабочее место</string>
+    <string name="s27" translatable="false">Порядок на столе.</string>
+    <string name="f27" translatable="false">Уберите лишнее. Хаос вокруг отвлекает внимание от решения сложных задач.</string>
+
+    <string name="t28" translatable="false">Дедлайны</string>
+    <string name="s28" translatable="false">Умножайте оценку на два.</string>
+    <string name="f28" translatable="false">Если кажется, что задача займет час, закладывайте два. Непредвиденное случится всегда.</string>
+
+    <string name="t29" translatable="false">Портфолио</string>
+    <string name="s29" translatable="false">Вкладывайтесь в GitHub.</string>
+    <string name="f29" translatable="false">Ваш код — это ваше резюме. Делайте проекты так, будто ими пользуются тысячи людей.</string>
+
+    <string name="t30" translatable="false">Финиш!</string>
+    <string name="s30" translatable="false">Вы прошли этот путь!</string>
+    <string name="f30" translatable="false">30 дней дисциплины делают из новичка профи. Не останавливайтесь на достигнутом!</string>
 </resources>
